@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>choiheeseung Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Inter, -apple-system, sans-serif; background: #fafafa; color: #1a1a1a; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem; }
+    .card { max-width: 420px; width: 100%; text-align: center; animation: fadeUp 0.8s ease-out; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .avatar { width: 96px; height: 96px; border-radius: 50%; background: linear-gradient(135deg, #e0e0e0, #c0c0c0); margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2.2rem; color: #fff; font-weight: 600; }
+    h1 { font-size: 1.5rem; font-weight: 600; margin-bottom: 0.35rem; }
+    .tagline { font-size: 0.95rem; color: #666; font-weight: 300; margin-bottom: 1.75rem; }
+    .bio { font-size: 0.9rem; line-height: 1.7; color: #444; margin-bottom: 2rem; }
+    .links { display: flex; flex-direction: column; gap: 0.6rem; }
+    .links a { display: block; padding: 0.75rem 1rem; border: 1px solid #e0e0e0; border-radius: 12px; text-decoration: none; color: #1a1a1a; font-size: 0.875rem; transition: all 0.2s ease; background: #fff; }
+    .links a:hover { border-color: #1a1a1a; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+    .divider { width: 32px; height: 1px; background: #d0d0d0; margin: 0 auto 1.75rem; }
+    footer { margin-top: 2.5rem; font-size: 0.75rem; color: #bbb; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">HS</div>
+    <h1>최희승</h1>
+    <p class="tagline">Developer and Creator</p>
+    <div class="divider"></div>
+    <p class="bio">안녕하세요! 새로운 기술을 탐구하고 의미 있는 프로덕트를 만드는 것을 좋아합니다. 끊임없이 배우고 성장하는 개발자입니다.</p>
+    <div class="links">
+      <a href="https://github.com/choiheeseung" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+      <a href="mailto:8chois@gmail.com">Email</a>
+    </div>
+    <footer>2026 choiheeseung</footer>
+  </div>
+</body>
+</html>
